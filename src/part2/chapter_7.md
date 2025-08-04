@@ -1,4 +1,4 @@
-## 合成器事件
+# 合成器事件
 
 在 Wayland 协议中，`wl_surface::commit()` 是客户端与合成器之间最核心的交互点。每当客户端希望更新其状态（例如 buffer、位置、子表面结构或配置回调），都会调用 `commit()` 将这一帧的状态提交至合成器端。
 
@@ -36,7 +36,7 @@ impl CompositorHandler for Smallvil {
 }
 ```
 
-### 核心处理流程解析：
+## 核心处理流程解析：
 
 1. **`on_commit_buffer_handler(surface)`**
 

@@ -1,6 +1,6 @@
 # Smallvil
 
-## 获取文件
+smallvil 是 smithay 提供的最小合成器的实现代码，总共不到 1k 行，非常适合初步了解与使用。
 
 使用 git 克隆 smallvil 代码
 

@@ -65,3 +65,5 @@ delegate_xdg_shell!(Smallvil);
 `space` 中只存放 `Window` 实例的逻辑坐标，以左上角为 (0,0)，x轴水平向右，y轴垂直向下（如果没有特殊说明，Smithay 中的坐标都是如此）。
 
 这一过程实现了 surface → toplevel → window 的封装绑定，使窗口能够在后续的渲染与输入流程中被统一处理。
+
+`XdgShellHandler` 还封装了多种事件处理，如全屏等，由读者自行探索。
